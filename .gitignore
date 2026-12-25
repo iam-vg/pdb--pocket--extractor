@@ -8,3 +8,12 @@ __pycache__/
 .DS_Store
 Thumbs.db
 *.log
+# Generated extraction outputs
+output/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
