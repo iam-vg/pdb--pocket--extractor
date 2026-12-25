@@ -1,0 +1,9 @@
+MODEL        1
+ATOM      1  CA  ALA A   1       2.000   0.000   0.000  1.00 20.00           C
+HETATM    2 ZN    ZN A 101       0.000   0.000   0.000  1.00 20.00          ZN
+ENDMDL
+MODEL        2
+ATOM      3  CA  GLY A   1       4.000   0.000   0.000  1.00 20.00           C
+HETATM    4 ZN    ZN A 101       0.000   0.000   0.000  1.00 20.00          ZN
+ENDMDL
+END
