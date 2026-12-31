@@ -17,3 +17,19 @@ __pycache__/
 
 # Virtual environments
 .venv/
+# Local database
+database/*.db
+database/*.db-shm
+database/*.db-wal
+
+# Editor temporary files
+*.swp
+*.swo
+# Local SQLite database
+database/*.db
+database/*.db-shm
+database/*.db-wal
+
+# Python cache
+__pycache__/
+*.py[cod]
